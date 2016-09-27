@@ -88,7 +88,7 @@ When the sitemap has been successfully written to the filesystem you’ll get th
 Is this your first sitemap Google suggests to submit the sitemap within a Google Sitemaps account. You can get one at http://www.google.com/webmasters/sitemaps/. This is the only possibility to track the status of the Google sitemap at the moment – so please do so.
 The message given by Sitepod only means that Google received the Podaac Sitemap URL, not that it successfully downloaded and computed the sitemap.
 
-## Watch your Website within Google
+## Monitor the Podaac Website within Google
 
 That’s it, you’ve successfully created your Google sitemap.
 So track the impact of Google Sitemaps you can query Google about the number of indexed pages: Type site:podaac.jpl.nasa.gov (modify the website after site: to match your website). Then you’ll see the number of indexed pages: Results 1-… of about x from … Where x is the number of pages of your website that is integrated in the Google Search index at the moment. This number can differ depending on your location because of the not synchronized Google index.
