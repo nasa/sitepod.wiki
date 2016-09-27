@@ -9,4 +9,4 @@
     * [settings/settings.inc.php](https://github.com/lewismc/sitepod/blob/master/settings/settings.inc.php) (to store your settings)
     * [settings/files.inc.php](https://github.com/lewismc/sitepod/blob/master/settings/files.inc.php) – (store information about generated sitemap; only useful for small websites)
 
-...That’s it, you can now proceed [using the sitemap generator](./usage.md).
+...That’s it, you can now proceed [using the sitemap generator]().
