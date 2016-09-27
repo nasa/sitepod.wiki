@@ -1,6 +1,6 @@
 # Setup & Usage
 
-Make shure you have installed this script as written in the [installation guide](./installation.md)
+Make shure you have installed this script as written in the [installation guide](https://github.com/lewismc/sitepod/wiki/Sitepod-Installation)
 
 Follow theses steps to generate your sitemap:
 
