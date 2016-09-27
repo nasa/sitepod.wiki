@@ -58,15 +58,13 @@ There will be no edit screen since this can slow down or kill your browser. The 
 
 ## Detailed information about the settings available
 
-    **Ping Google** – inform Google when a sitemap has been created
-    **Timeout functionality** – Podaac Sitemap allows you to set the time how long it will perform the actions. This is necessary if you’re running a big website with many urls, but your webhoster allows you to execute php scripts only for a short amount of time.
+ * Ping Google – inform Google when a sitemap has been created
+ * Timeout functionality – Podaac Sitemap allows you to set the time how long it will perform the actions. This is necessary if you’re running a big website with many urls, but your webhoster allows you to execute php scripts only for a short amount of time.
 
-    There are two different timeouts that might occur:
+There are two different timeouts that might occur:
 
-     * **PHP timeout**: The PHP engine stops the exection and prints an error at the end of the script.
-        **Solution**: Just press the Setup link, enable the timeout and type in the average time to the timeout (normally 30 seconds) minus 5 seconds (backup) time. Now the browser is forced to reload the page with javascript (if not enabled, please do it here!) when a timeout occurs.
-     * **Webserver timeout**: The webserver stops the output thread and does not print an error at the end of the script.
-       **Solution**: Just press the Setup link, enable the timeout and type in the average time to the timeout (normally 300 seconds) minus 5 seconds (backup) time.
+ * PHP timeout: The PHP engine stops the exection and prints an error at the end of the script. **Solution**: Just press the Setup link, enable the timeout and type in the average time to the timeout (normally 30 seconds) minus 5 seconds (backup) time. Now the browser is forced to reload the page with javascript (if not enabled, please do it here!) when a timeout occurs.
+ * Webserver timeout: The webserver stops the output thread and does not print an error at the end of the script. **Solution**: Just press the Setup link, enable the timeout and type in the average time to the timeout (normally 300 seconds) minus 5 seconds (backup) time.
 
 ## Run Podaac Sitemap
 
