@@ -76,7 +76,7 @@ Edit the result
 
 If you checked the “Display edit screen after scan” checkbox, you’ll see a page like this:
 
-...
+![Sitemap Structure](https://github.com/lewismc/podaac_sitemap/blob/master/docs/screen2.jpg)
 
 You can now adopt the settings to your needs. Press the “Create file” button to use this information for generation of the sitemap file.
 
