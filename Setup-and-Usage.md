@@ -9,7 +9,7 @@ Follow theses steps to generate your sitemap:
 3. Edit the result
 4. Store sitemap
 5. Inform Google
-6. Watch your website within Google
+6. Watch the Podaac website within Google
 
 ## Setup
 
