@@ -19,12 +19,12 @@ This should be it... new versions of Sitepod are automatically fetched from tags
 
 Tag/version names should match 'X.Y.Z', or 'vX.Y.Z', with an optional suffix for RC, beta, alpha or patch versions. Here are a few examples of valid tag names:
 
-1.0.0
-v1.0.0
-1.10.5-RC1
-v4.4.4beta2
-v2.0.0-alpha
-v2.0.4-p1
+ * 1.0.0
+ * v1.0.0
+ * 1.10.5-RC1
+ * v4.4.4beta2
+ * v2.0.0-alpha
+ * v2.0.4-p1
 
 Branches will automatically appear as "dev" versions that are easily installable by anyone that wants to try Sitepod's latest and greatest, but that does not mean you should not tag releases. The use of Semantic Versioning is strongly encouraged.
 
