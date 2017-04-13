@@ -1,6 +1,6 @@
 # Setup & Usage
 
-Make sure you have installed this script as written in the [installation guide](https://github.com/lewismc/sitepod/wiki/Sitepod-Installation)
+Make sure you have installed Sitepod as per the [installation guide](https://github.com/nasa/sitepod/wiki/Sitepod-Installation)
 
 Follow theses steps to generate your sitemap:
 
@@ -16,7 +16,7 @@ Follow theses steps to generate your sitemap:
 Execute the script with your browser: browse to [http://podaac.jpl.nasa.gov/admin/sitemap/](http://podaac.jpl.nasa.gov/admin/sitemap/).
 You’ll get a screen like this:
 
-![Admin Screen](https://github.com/lewismc/sitepod/blob/master/docs/screen1.jpg)
+![Admin Screen](https://github.com/nasa/sitepod/blob/master/docs/screen1.jpg)
 
 Set the settings according to the following cases
 
@@ -74,7 +74,7 @@ Press the Submit Settings button to store the settings and start the scan of you
 
 If you checked the “Display edit screen after scan” checkbox, you’ll see a page like this:
 
-![Sitemap Structure](https://github.com/lewismc/sitepod/blob/master/docs/screen2.jpg)
+![Sitemap Structure](https://github.com/nasa/sitepod/blob/master/docs/screen2.jpg)
 
 You can now adopt the settings to your needs. Press the “Create file” button to use this information for generation of the sitemap file.
 
