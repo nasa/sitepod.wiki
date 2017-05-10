@@ -5,10 +5,13 @@ This wiki page exists as a resource for NASA ESDIS stakeholders to document thei
 The subsections below provide an alphabetical list of DAAC's who are working towards or have implemented Sitemap's with or without using Sitepod.
 
 ## ORNL
-DAAC: [Oak Ridge National Laboratory](https://daac.ornl.gov/)
-PoC: Daine M. Wright @eniad
-Sitemap Generator: Sitepod
-Comments:
+**DAAC**: [Oak Ridge National Laboratory](https://daac.ornl.gov/)
+
+**PoC**: Daine M. Wright @eniad
+
+**Sitemap Generator**: Sitepod
+
+**Comments**:
 As you note, I am working on adding Sitepod to ORNL DAAC websites. I'll outline the reasons we've need a stand alone, robust sitemap generator.
 
 A sitemap generator has been on my to-do list, but it has always been a low priority because our SE indexes and rankings seem ok. I've looked at other options, both pre-made and writing my own. Lewis's move of Sitepod to the NASA github gave me a clear choice and the push to move forward.
@@ -20,10 +23,14 @@ We have other, simpler websites that use the same set up a the main site. It's b
 We have considered moving the website to a CMS, but we have instead decided improve it. We are using Drupal and Drupal's sitemap module for several sites, notably our news site (https://daac-news.ornl.gov).
 
 ## PO.DAAC
-DAAC: [Physical Oceanography Distributed Active Archive Center](https://podaac.jpl.nasa.gov)
-PoC: Lewis John McGibbney @lewismc
-Sitemap Generator: Sitepod
-Comments:
+**DAAC**: [Physical Oceanography Distributed Active Archive Center](https://podaac.jpl.nasa.gov)
+
+**PoC**: Lewis John McGibbney @lewismc
+
+**Sitemap Generator**: Sitepod
+
+**Comments**:
+Sitemap generation is an open ticket item within the PO.DAAC issue tracker (Redmine). We are actively working towards test and improving deployment options. Further details coming soon.
 
 
 
