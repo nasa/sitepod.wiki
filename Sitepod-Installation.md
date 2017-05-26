@@ -7,7 +7,7 @@ Either...
 
 OR...
 
-# Use the Composer PHP Package Manager
+## Use the Composer PHP Package Manager
 ```
 $ composer require nasa/sitepod
 ```
