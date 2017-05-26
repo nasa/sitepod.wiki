@@ -13,7 +13,7 @@ Follow theses steps to generate your sitemap:
 
 ## Setup
 
-Execute the script with your browser: browse to [http://podaac.jpl.nasa.gov/admin/sitemap/](http://podaac.jpl.nasa.gov/admin/sitemap/).
+Execute the script with your browser: browse to http://localhost/~${username}/admin/sitepod/sitepod/.
 You’ll get a screen like this:
 
 ![Admin Screen](https://github.com/nasa/sitepod/blob/master/docs/screen1.jpg)
