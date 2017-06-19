@@ -19,7 +19,7 @@ Either way, once you have the software locally, you then can install it.
 
 # Installation
 
- * run ```composer dump-autoload```, this generates a **vendor** folder with the dependencies and the autoloading files into the project root folder. 
+ * run ```composer install```, this generates a **vendor** folder with the dependencies and the autoloading files into the project root folder. 
  * Copy **sitemap.xml** and **sitemap.xml.gz** into the root directory of your website.
 
 ... that’s it, you can now proceed [using the sitemap generator](https://github.com/nasa/sitepod/wiki/Setup-and-Usage).
