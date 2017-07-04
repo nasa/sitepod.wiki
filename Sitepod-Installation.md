@@ -21,6 +21,6 @@ Either way, once you have the software locally, you then can install it.
 
  * run ```composer install```, this generates a **vendor** folder with the dependencies and the autoloading files into the project root folder. 
  * Copy **sitemap.xml** and **sitemap.xml.gz** into the root directory of your website.
- * create a subdirectory named **tmp** in the sitepod project directory. Reasoning for this is explained in [ISSUE-29](https://github.com/nasa/sitepod/pull/30).
+ * The project uses the [Fat-Free Framework](https://fatfreeframework.com/3.6/home) for [templating](https://fatfreeframework.com/3.6/views-and-templates), that requires a **tmp** subdirectory in the sitepod project directory. If it is not exists the framework creates it. Make sure the php script has write access to create the directory.
 
 ... that’s it, you can now proceed [using the sitemap generator](https://github.com/nasa/sitepod/wiki/Setup-and-Usage).
