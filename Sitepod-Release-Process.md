@@ -6,6 +6,14 @@ The following document should be followed for anyone wishing to release Sitepod.
 
 Ensure to update the [PSNG_VERSION constant](https://github.com/nasa/sitepod/blob/master/inc/Ontology.php#L20) in **inc/Ontology.php** to the version you want to release. Note, this needs to contain semantic versioning e.g. 1.5.3
 
+## Update sonar.projectVersion
+
+Update **sonar.projectVersion** value in [sonar-project.properties](https://github.com/nasa/sitepod/blob/master/sonar-project.properties#L5)
+
+## Ensure composer.json composer.json is valid
+
+Run ```composer validate```, address any issues.
+
 ## Create a Tag for the Release
 Create a tag with the following command
 
